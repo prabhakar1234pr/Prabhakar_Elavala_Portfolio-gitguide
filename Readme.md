@@ -17,4 +17,4 @@ This repository is part of my learning journey with GitGuide. I'm learning to bu
 - [Add other social links if you want]
 
 ---
-*This project is part of the GitGuide learning platform.*
+This project is part of the GitGuide learning platform.
